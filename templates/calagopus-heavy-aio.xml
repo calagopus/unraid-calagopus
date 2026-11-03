@@ -26,7 +26,7 @@
   <ExtraSearchTerms>pterodactyl wings game servers minecraft rust panel management</ExtraSearchTerms>
 
   <Requires>
-Requires PostgreSQL and Valkey containers on the same Docker network. Follow the instructions at https://calagopus.com/docs/panel/installation/unraid. 
+Requires PostgreSQL and Valkey containers on the same Docker network. Follow the instructions at https://calagopus.com/docs/panel/installation/external-methods/unraid.
   </Requires>
 
   <Changes>
