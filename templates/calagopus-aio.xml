@@ -1,7 +1,7 @@
 <Container version="2">
   <Name>calagopus-aio</Name>
-  <Repository>ghcr.io/calagopus/panel:aio</Repository>
-  <Registry>https://ghcr.io/calagopus/panel</Registry>
+  <Repository>calagopus/panel:aio</Repository>
+  <Registry>https://hub.docker.com</Registry>
   <Network>calagopus</Network>
 
   <Shell>bash</Shell>
@@ -19,7 +19,7 @@
 
   <ReadMe>https://raw.githubusercontent.com/calagopus/panel/main/README.md</ReadMe>
 
-  <Discord>https://discord.gg/uSM8tvTxBV</Discord>
+  <Discord>https://discord.gg/calagopus</Discord>
 
   <Category>GameServers: Tools:System</Category>
 
@@ -30,6 +30,9 @@ Requires PostgreSQL and Valkey containers on the same Docker network. Follow the
   </Requires>
 
   <Changes>
+### 2026-11-03
+- Change image from GHCR to DockerHub
+
 ### 2026-08-18
 - Move Wings config/data/log/tmp mount points under /mnt/user/appdata/calagopus/wings/ (previously mapped to host paths outside appdata, which get wiped on Unraid restart).
 
